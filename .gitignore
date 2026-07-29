@@ -1,0 +1,11 @@
+*.out
+*.wlf
+*.bak
+*_lib.qdb/
+*_info/
+transcript
+git add *.ipynb
+git commit -m "Add ML notebooks"
+git remote add origin https://github.com/shawkyinheimer/MLprojects.git
+git branch -M main
+git push -u origin main
