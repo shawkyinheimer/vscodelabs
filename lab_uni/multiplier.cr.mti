@@ -1,0 +1,22 @@
+/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/half_adder.v {1 {vlog -work work -stats=none /home/shawky/Downloads/modelsim/vscodelabs/lab_uni/half_adder.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module half_adder
+
+Top level modules:
+	half_adder
+
+} {} {}} /home/shawky/Downloads/modelsim/vscodelabs/lab_uni/full_adder.v {1 {vlog -work work -stats=none /home/shawky/Downloads/modelsim/vscodelabs/lab_uni/full_adder.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module full_adder
+
+Top level modules:
+	full_adder
+
+} {} {}} /home/shawky/Downloads/modelsim/vscodelabs/lab_uni/ripple_adder.v {1 {vlog -work work -stats=none /home/shawky/Downloads/modelsim/vscodelabs/lab_uni/ripple_adder.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ripple_adder
+
+Top level modules:
+	ripple_adder
+
+} {} {}}

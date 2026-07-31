@@ -1,0 +1,58 @@
+# Loading project multiplier
+pwd
+# /home/shawky/Downloads/modelsim/vscodelabs/lab_uni
+cd 
+# reading /home/shawky/Downloads/modelsim/modelsim_ase/linuxaloem/../modelsim.ini
+cd Downloads
+cs modelsim
+# invalid command name "cs"
+cd modelsim
+cd labs
+cd lab8
+vsim work.clock_divider
+# vsim work.clock_divider 
+# Start time: 23:08:00 on Apr 30,2026
+# Loading work.clock_divider
+vsim work.clock_divider
+# End time: 23:08:05 on Apr 30,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim work.clock_divider 
+# Start time: 23:08:05 on Apr 30,2026
+# Loading work.clock_divider
+quit -sim
+# End time: 23:08:57 on Apr 30,2026, Elapsed time: 0:00:52
+# Errors: 0, Warnings: 0
+vsim work.clock_divider
+# vsim work.clock_divider 
+# Start time: 23:09:05 on Apr 30,2026
+# Loading work.clock_divider
+quit -sim
+# End time: 23:09:15 on Apr 30,2026, Elapsed time: 0:00:10
+# Errors: 0, Warnings: 0
+vsim work.clock_divider
+# vsim work.clock_divider 
+# Start time: 23:09:16 on Apr 30,2026
+# Loading work.clock_divider
+vsim work.clock_divider
+# End time: 23:09:23 on Apr 30,2026, Elapsed time: 0:00:07
+# Errors: 0, Warnings: 0
+# vsim work.clock_divider 
+# Start time: 23:09:23 on Apr 30,2026
+# Loading work.clock_divider
+quit -sim
+# End time: 23:09:28 on Apr 30,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# Loading project onehotcounter
+# Compile of onehot.v failed with 4 errors.
+# Compile of onehot.v was successful.
+# Compile of onehot.v failed with 2 errors.
+# Compile of onehot.v failed with 2 errors.
+# Compile of onehot.v failed with 1 errors.
+# Compile of onehot.v was successful.
+# Compile of onehot.v was successful.
+# Compile of clock_divider.v was successful.
+# 2 compiles, 0 failed with no errors.
+# Compile of onehot.v was successful.
+# Compile of clock_divider.v was successful.
+# Compile of onehot_counter.v was successful.
+# 3 compiles, 0 failed with no errors.

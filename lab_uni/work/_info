@@ -1,0 +1,128 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/shawky/Downloads/modelsim/vscodelabs/lab_uni
+vfull_adder
+Z1 !s110 1777361717
+!i10b 1
+!s100 3HCBk9kYn^>D??G@1M[L<0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I=]5Bd89ObUZXYZ:9O[oUD0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1777361525
+8/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/full_adder.v
+F/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/full_adder.v
+!i122 36
+L0 1 12
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1777361717.000000
+!s107 /home/shawky/Downloads/modelsim/vscodelabs/lab_uni/full_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/full_adder.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vhalf_adder
+R1
+!i10b 1
+!s100 NK3Q0:2T;bH>hiaho^ZP@1
+R2
+IcaI:c30L?SXbWbQdh59MY0
+R3
+R0
+w1777359396
+8/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/half_adder.v
+F/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/half_adder.v
+!i122 35
+L0 1 9
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/shawky/Downloads/modelsim/vscodelabs/lab_uni/half_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/half_adder.v|
+!i113 1
+R6
+R7
+vMUX
+Z8 !s110 1777358568
+!i10b 1
+!s100 i7Jl04gJQzMigj=3;h@n60
+R2
+ITaW>5iQ^QP3Z;PiBN_I@@1
+R3
+R0
+w1777357272
+8/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/MUX.v
+F/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/MUX.v
+!i122 12
+L0 1 11
+R4
+r1
+!s85 0
+31
+Z9 !s108 1777358568.000000
+!s107 /home/shawky/Downloads/modelsim/vscodelabs/lab_uni/MUX.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/MUX.v|
+!i113 1
+R6
+R7
+n@m@u@x
+vMUX_tb
+R8
+!i10b 1
+!s100 2Ob8PlZ0hZFA4>`4`>KS73
+R2
+IEUdcoUL9[6]2OaET@iV_:2
+R3
+R0
+w1777358566
+8/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/MUX_tb.v
+F/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/MUX_tb.v
+!i122 13
+Z10 L0 1 15
+R4
+r1
+!s85 0
+31
+R9
+!s107 /home/shawky/Downloads/modelsim/vscodelabs/lab_uni/MUX_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/MUX_tb.v|
+!i113 1
+R6
+R7
+n@m@u@x_tb
+vripple_adder
+R1
+!i10b 1
+!s100 MC@PefVL?^[<m?LJnVml[1
+R2
+I6a]>2D5O1Z;QD2aAc387c3
+R3
+R0
+w1777361709
+8/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/ripple_adder.v
+F/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/ripple_adder.v
+!i122 37
+R10
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/shawky/Downloads/modelsim/vscodelabs/lab_uni/ripple_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/home/shawky/Downloads/modelsim/vscodelabs/lab_uni/ripple_adder.v|
+!i113 1
+R6
+R7
